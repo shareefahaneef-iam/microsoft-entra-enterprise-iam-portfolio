@@ -5,6 +5,14 @@ This module provides a management reporting model for enterprise Identity and Ac
 
 **Status:** Portfolio prototype using illustrative sample data. It is not connected to a live Microsoft Entra ID or SailPoint environment.
 
+## Dashboard
+
+The companion Excel workbook contains an interactive management dashboard, metric data, definitions and an action tracker.
+
+[Open the Enterprise IAM Management Dashboard](./Enterprise_IAM_Management_Dashboard.xlsx)
+
+The workbook uses illustrative sample data only. It is not a live connection to Microsoft Entra ID or SailPoint. Download the workbook from GitHub and open it in Excel to use its filters and dashboard features.
+
 ## Dashboard scope
 
 ### KPIs — operational performance
@@ -44,8 +52,6 @@ Before production use, each metric must have:
 
 Targets in the sample dataset are illustrative and must be calibrated to organisational risk appetite and control requirements.
 
-## Files
-- `Metric-Definitions.csv` — definitions, direction, target and suggested owner.
-- `Sample-Metric-Data.csv` — illustrative reporting data.
-
-The companion Excel prototype contains the interactive management dashboard and action tracker. 
+## Supporting files
+- [Metric-Definitions.csv](./Metric-Definitions.csv) — definitions, direction, target and suggested owner.
+- [Sample-Metric-Data.csv](./Sample-Metric-Data.csv) — illustrative reporting data.
