@@ -1,0 +1,9 @@
+Type,Metric,Definition,Target,Performance Direction,Measurement Unit,Suggested Owner,Frequency
+KPI,Access review completion,Percentage of required access reviews completed within the reporting period,98%,Higher,%,IAM Governance,Monthly
+KPI,Leaver access revoked within SLA,Percentage of terminated-user access cases completed within the approved SLA,99%,Higher,%,IAM Operations,Monthly
+KPI,MFA coverage,Percentage of in-scope identities protected by MFA,100%,Higher,%,Identity Security,Monthly
+KPI,Provisioning within SLA,Percentage of access requests fulfilled within the approved SLA,95%,Higher,%,IAM Operations,Monthly
+KRI,Orphaned accounts,Count of accounts without a validated accountable owner,0,Lower,accounts,Application Owners,Monthly
+KRI,Standing privileged assignments,Count of privileged assignments that remain permanently active,10,Lower,assignments,PAM Owner,Monthly
+KRI,Dormant accounts over 90 days,Count of accounts inactive for more than 90 days,0,Lower,accounts,IAM Operations,Monthly
+KRI,Open high-risk access exceptions,Count of unresolved high-risk access exceptions,0,Lower,exceptions,Risk & Compliance,Monthly
