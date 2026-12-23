@@ -1,6 +1,6 @@
 # Enterprise IAM Portfolio — Start Here
 
-This guide provides the structure of the portfolio and direct access to its 13 modules.
+This guide provides the structure of the portfolio and direct access to its published modules.
 
 ## Portfolio Focus
 
@@ -10,21 +10,21 @@ It reflects professional experience across banking and technology environments, 
 
 ## Module Directory
 
-| Module | Topic | Link |
+| Module | Topic | Status |
 |---|---|---|
-| 01 | Enterprise IAM Strategy & Roadmap | [Explore](../01-IAM-Strategy-and-Roadmap/README.md) |
-| 02 | Identity Lifecycle Management – JML | [Explore](../02-Identity-Lifecycle-Management/README.md) |
-| 03 | RBAC, Entitlement Management & SoD | [Explore](../03-RBAC-and-SoD/README.md) |
-| 04 | Identity Governance & Access Reviews | [Explore](../04-Identity-Governance-and-Access-Reviews/README.md) |
-| 05 | Privileged Access Management | [Explore](../05-Privileged-Access-Management/README.md) |
-| 06 | Conditional Access & MFA | [Explore](../06-Conditional-Access-and-MFA/README.md) |
-| 07 | Application Integration & Federation | [Explore](../07-Application-Integration-and-Federation/README.md) |
-| 08 | Hybrid Identity Architecture | [Explore](../08-Hybrid-Identity/README.md) |
-| 09 | PowerShell & Identity Automation | [Explore](../09-PowerShell-and-Automation/README.md) |
-| 10 | Endpoint Privilege Management | [Explore](../10-Endpoint-Privilege-Management/README.md) |
-| 11 | IAM Governance, Risk & Assurance | [Explore](../11-IAM-Governance-and-Assurance/README.md) |
-| 12 | IAM Metrics, KPIs & Reporting | [Explore](../12-IAM-Metrics-and-Reporting/README.md) |
-| 13 | Advanced Identity & Workload Governance | [Explore](../13-Advanced-Identity-and-Workload-Governance/README.md) |
+| 01 | Enterprise IAM Strategy & Roadmap | [Published](../01-IAM-Strategy-and-Roadmap/README.md) |
+| 02 | Identity Lifecycle Management – JML | Planned |
+| 03 | RBAC, Entitlement Management & SoD | Planned |
+| 04 | Identity Governance & Access Reviews | Planned |
+| 05 | Privileged Access Management | Planned |
+| 06 | Conditional Access & MFA | Planned |
+| 07 | Application Integration & Federation | Planned |
+| 08 | Hybrid Identity Architecture | Planned |
+| 09 | PowerShell & Identity Automation | Planned |
+| 10 | Endpoint Privilege Management | Planned |
+| 11 | IAM Governance, Risk & Assurance | Planned |
+| 12 | IAM Metrics, KPIs & Reporting | [Published](../12-IAM-Metrics-and-Reporting/README.md) |
+| 13 | Advanced Identity & Workload Governance | [Published](../13-Advanced-Identity-and-Workload-Governance/README.md) |
 
 ## Featured Artefacts
 
