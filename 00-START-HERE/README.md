@@ -1,23 +1,14 @@
-# Start Here — Enterprise IAM Portfolio
+# Enterprise IAM Portfolio — Start Here
 
-Welcome to my Enterprise Identity and Access Management portfolio.
+This guide provides the structure of the portfolio and direct access to its 13 modules.
 
-This portfolio brings together enterprise IAM strategy, identity governance, access controls, privileged access, Microsoft Entra ID architecture, risk management and management reporting.
+## Portfolio Focus
+
+The portfolio covers enterprise IAM strategy and operating models, identity lifecycle management, access governance, privileged access, Microsoft Entra ID security, application and workload identities, risk and assurance, and management reporting.
 
 It reflects professional experience across banking and technology environments, supported by structured learning, practical exercises and enterprise-focused governance designs.
 
-## Professional Focus
-
-- Enterprise IAM strategy, governance and operating models.
-- Identity lifecycle management and access governance.
-- RBAC, entitlement management and Segregation of Duties.
-- Privileged access governance and identity security.
-- Microsoft Entra ID, Conditional Access, MFA and PIM.
-- Application identities, federation and workload governance.
-- IAM risk, assurance, audit evidence and remediation.
-- Management KPIs, KRIs and reporting.
-
-## Explore the Portfolio
+## Module Directory
 
 | Module | Topic | Link |
 |---|---|---|
@@ -35,29 +26,34 @@ It reflects professional experience across banking and technology environments, 
 | 12 | IAM Metrics, KPIs & Reporting | [Explore](../12-IAM-Metrics-and-Reporting/README.md) |
 | 13 | Advanced Identity & Workload Governance | [Explore](../13-Advanced-Identity-and-Workload-Governance/README.md) |
 
-## Featured Management Dashboard
+## Featured Artefacts
 
-Explore the interactive management reporting prototype covering IAM KPIs, KRIs, metric definitions and remediation tracking.
+### Management Reporting
 
-[Open Module 12 — IAM Metrics, KPIs & Reporting](../12-IAM-Metrics-and-Reporting/README.md)
+Module 12 presents an IAM management reporting prototype covering KPIs, KRIs, metric definitions and remediation tracking.
 
-[Open the Excel Management Dashboard](../12-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
+- [Module 12 overview](../12-IAM-Metrics-and-Reporting/README.md)
+- [Excel Management Dashboard](../12-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
 
-## Featured Governance Artefacts
+### Workload Identity Governance
 
-Module 13 includes practical workload identity governance templates:
+Module 13 includes structured examples for governing application and workload identities.
 
 - [Workload Identity Inventory](../13-Advanced-Identity-and-Workload-Governance/Workload-Identity-Inventory-Template.csv)
 - [Workload Identity Risk Assessment](../13-Advanced-Identity-and-Workload-Governance/Workload-Identity-Risk-Assessment-Template.csv)
 
-## How to Navigate
+## How the Modules Are Structured
 
-Start with Module 01 for the enterprise IAM strategy and roadmap, then explore the specialist modules based on your area of interest. Modules 12 and 13 provide management reporting and advanced workload identity governance examples.
+Modules use a consistent enterprise lens where relevant: business context, objectives, architecture or control design, implementation approach, testing and validation, security impact, governance, audit evidence and improvement opportunities.
 
-## Portfolio Evidence
+## Evidence Classification
 
-The modules include architecture and governance designs, scenario-based assessments, sample data, templates and practical learning exercises. Each artefact describes its scope and approach so that proposed designs, simulations and hands-on work can be understood in context.
+- **Hands-on Lab:** Configuration and testing completed in a controlled learning environment.
+- **Simulation:** Scenario-based work using sample data, scripts or documentation.
+- **Architecture & Design:** Proposed enterprise solutions, governance frameworks and implementation recommendations.
+
+This distinction makes the scope of each artefact clear and avoids presenting simulated or proposed work as production implementation.
 
 ---
 
-[Return to the Main Portfolio README](../README.md)
+[Return to the Main Portfolio](../README.md)
