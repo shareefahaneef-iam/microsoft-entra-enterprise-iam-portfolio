@@ -48,4 +48,4 @@ Targets in the sample dataset are illustrative and must be calibrated to organis
 - `Metric-Definitions.csv` — definitions, direction, target and suggested owner.
 - `Sample-Metric-Data.csv` — illustrative reporting data.
 
-The companion Excel prototype contains the interactive management dashboard and action tracker. The workbook should be added to this folder as `Enterprise_IAM_Management_Dashboard.xlsx` after upload.
+The companion Excel prototype contains the interactive management dashboard and action tracker. 
