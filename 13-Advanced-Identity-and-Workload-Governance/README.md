@@ -158,10 +158,27 @@ Expected outcomes include ownership remediation, permission reduction, credentia
 
 ## 10. Governance Artefacts
 
-This module includes two reusable templates:
+This module includes two working templates with completed example records:
 
-- [Workload Identity Inventory Template](./Workload-Identity-Inventory-Template.csv) — records identity details, ownership, permissions, credentials, lifecycle status and review information.
-- [Workload Identity Risk Assessment Template](./Workload-Identity-Risk-Assessment-Template.csv) — records risk scenarios, likelihood, impact, control effectiveness, residual risk and remediation actions.
+- [Workload Identity Inventory](./Workload-Identity-Inventory-Template.csv) — records identity details, ownership, permissions, credentials, lifecycle status and review information. The examples show an active service principal, a managed identity and a legacy identity requiring an ownership and retirement decision.
+- [Workload Identity Risk Assessment](./Workload-Identity-Risk-Assessment-Template.csv) — records risk scenarios, likelihood, impact, control effectiveness, residual risk and remediation actions. The examples show how excessive permissions, expired credentials and access scope are assessed and prioritised.
+
+The example identities, identifiers and approval references are fictional. They demonstrate the governance process and are not tenant records.
+
+### Risk scoring method
+
+Likelihood and impact are each scored from 1 (lowest) to 5 (highest). The risk score is calculated as:
+
+**Risk score = Likelihood × Impact**
+
+| Score | Rating |
+|---:|---|
+| 1–4 | Low |
+| 5–9 | Medium |
+| 10–16 | High |
+| 17–25 | Critical |
+
+Inherent risk represents exposure before considering the effectiveness of controls. Residual risk represents the remaining exposure after controls are considered. Remediation actions should have an accountable owner, target date and status.
 
 ## 11. Strategic Value and Leadership Perspective
 
