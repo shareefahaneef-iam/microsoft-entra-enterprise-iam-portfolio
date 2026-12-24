@@ -69,7 +69,7 @@ Module 03 presents a role-based access governance model, an Access Control Matri
 Module 11 presents an IAM management reporting prototype covering KPIs, KRIs, metric definitions and remediation tracking.
 
 - [Module 11 overview](../11-IAM-Metrics-and-Reporting/README.md)
-- [Excel Management Dashboard](../12-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
+- [Excel Management Dashboard](../11-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
 
 ### Workload Identity Governance
 
