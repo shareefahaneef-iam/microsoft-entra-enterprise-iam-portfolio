@@ -8,7 +8,7 @@ This portfolio presents enterprise-focused work across Identity and Access Manag
 
 **[Start Here — Portfolio Guide and Module Directory](./00-START-HERE/README.md)**
 
-The guide provides the portfolio structure, all 13 module links and selected supporting artefacts.
+The guide provides the portfolio structure, module directory and selected supporting artefacts.
 
 ## Featured Work
 
