@@ -19,8 +19,8 @@ The guide provides the portfolio structure, module directory and selected suppor
 - **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
 - **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
 - **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
-- **[Module 11 — IAM Metrics, KPIs & Reporting](./11-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
-- **[Module 12 — Advanced Identity & Workload Governance](./12-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
+- **[Module 10 — IAM Metrics, KPIs & Reporting](./10-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
+- **[Module 11 — Advanced Identity & Workload Governance](./11-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
 
 ## Technology Focus
 
