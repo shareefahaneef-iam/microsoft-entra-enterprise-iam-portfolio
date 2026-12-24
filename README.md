@@ -12,14 +12,15 @@ The guide provides the portfolio structure, module directory and selected suppor
 
 ## Featured Work
 
+- **[Module 08 — PowerShell & Identity Automation](./08-PowerShell-and-Identity-Automation/README.md):** Governance-led PowerShell and Microsoft Graph automation design, read-only identity reporting, lifecycle monitoring and automation controls.
 - **[Module 07 — Application Integration & Federation](./07-Application-Integration-and-Federation/README.md):** Enterprise application onboarding, SSO, SAML, OAuth 2.0, OpenID Connect, SCIM, application permissions and credential governance.
 - **[Module 06 — Conditional Access & MFA](./06-Conditional-Access-and-MFA/README.md):** Enterprise Conditional Access governance, phishing-resistant MFA for privileged identities, risk-based access and authentication assurance.
 - **[Module 05 — Privileged Access Management (PAM)](./05-Privileged-Access-Management/README.md):** Privileged identity governance, just-in-time elevation, approval controls, emergency access and management risk indicators.
 - **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
 - **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
 - **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
-- **[Module 12 — IAM Metrics, KPIs & Reporting](./12-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
-- **[Module 13 — Advanced Identity & Workload Governance](./13-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
+- **[Module 11 — IAM Metrics, KPIs & Reporting](./11-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
+- **[Module 12 — Advanced Identity & Workload Governance](./12-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
 
 ## Technology Focus
 
