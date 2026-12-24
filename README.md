@@ -12,6 +12,7 @@ The guide provides the portfolio structure, all 13 module links and selected sup
 
 ## Featured Work
 
+- **[Module 07 — Application Integration & Federation](./07-Application-Integration-and-Federation/README.md):** Enterprise application onboarding, SSO, SAML, OAuth 2.0, OpenID Connect, SCIM, application permissions and credential governance.
 - **[Module 06 — Conditional Access & MFA](./06-Conditional-Access-and-MFA/README.md):** Enterprise Conditional Access governance, phishing-resistant MFA for privileged identities, risk-based access and authentication assurance.
 - **[Module 05 — Privileged Access Management (PAM)](./05-Privileged-Access-Management/README.md):** Privileged identity governance, just-in-time elevation, approval controls, emergency access and management risk indicators.
 - **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
