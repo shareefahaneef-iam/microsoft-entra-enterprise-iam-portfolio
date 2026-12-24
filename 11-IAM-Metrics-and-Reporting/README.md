@@ -9,7 +9,7 @@ This module provides a management reporting model for enterprise Identity and Ac
 
 The companion Excel workbook contains an interactive management dashboard, metric data, definitions and an action tracker.
 
-[Open the Enterprise IAM Management Dashboard](../12-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
+[Open the Enterprise IAM Management Dashboard](./Enterprise_IAM_Management_Dashboard.xlsx)
 
 The workbook uses illustrative sample data only. It is not a live connection to Microsoft Entra ID or SailPoint. Download the workbook from GitHub and open it in Excel to use its filters and dashboard features.
 
