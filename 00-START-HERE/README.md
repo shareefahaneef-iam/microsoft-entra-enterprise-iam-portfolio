@@ -16,7 +16,7 @@ It reflects professional experience across banking and technology environments, 
 | 02 | Identity Lifecycle Management – JML | [Published](../02-Identity-Lifecycle-Management/README.md) |
 | 03 | RBAC, Entitlement Management & SoD | [Published](../03-RBAC-Entitlement-Management-and-SoD/README.md) |
 | 04 | Identity Governance & Access Reviews | [Published](../04-Identity-Governance-and-Access-Reviews/README.md) |
-| 05 | Privileged Access Management | Planned |
+| 05 | Privileged Access Management (PAM) | [Published](../05-Privileged-Access-Management/README.md) |
 | 06 | Conditional Access & MFA | Planned |
 | 07 | Application Integration & Federation | Planned |
 | 08 | Hybrid Identity Architecture | Planned |
@@ -28,13 +28,19 @@ It reflects professional experience across banking and technology environments, 
 
 ## Featured Artefacts
 
-### Access Governance – Module 04
+### Privileged Access Governance — Module 05
+
+Module 05 presents a proposed PAM governance framework covering privileged role eligibility, just-in-time elevation, approval, emergency access, recertification and management reporting.
+
+- [Module 05 overview](../05-Privileged-Access-Management/README.md)
+
+### Access Governance — Module 04
 
 Module 04 presents a governance operating model for periodic access certification and event-driven access reviews following department, job-title or responsibility changes.
 
 - [Module 04 overview](../04-Identity-Governance-and-Access-Reviews/README.md)
 
-### Role and Entitlement Governance – Module 03
+### Role and Entitlement Governance — Module 03
 
 Module 03 presents a role-based access governance model, an Access Control Matrix, entitlement ownership and illustrative SoD conflict scenarios.
 
@@ -52,6 +58,7 @@ Module 12 presents an IAM management reporting prototype covering KPIs, KRIs, me
 
 Module 13 includes structured examples for governing application and workload identities.
 
+- [Module 13 overview](../13-Advanced-Identity-and-Workload-Governance/README.md)
 - [Workload Identity Inventory](../13-Advanced-Identity-and-Workload-Governance/Workload-Identity-Inventory-Template.csv)
 - [Workload Identity Risk Assessment](../13-Advanced-Identity-and-Workload-Governance/Workload-Identity-Risk-Assessment-Template.csv)
 
