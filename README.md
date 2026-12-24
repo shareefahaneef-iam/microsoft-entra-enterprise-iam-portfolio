@@ -12,6 +12,7 @@ The guide provides the portfolio structure, module directory and selected suppor
 
 ## Featured Work
 
+- **[Module 09 — IAM Governance, Risk & Assurance](./09-IAM-Governance-Risk-and-Assurance/README.md):** Information security policy library, IAM risk and control frameworks, assurance, audit remediation and exception governance.
 - **[Module 08 — PowerShell & Identity Automation](./08-PowerShell-and-Identity-Automation/README.md):** Governance-led PowerShell and Microsoft Graph automation design, read-only identity reporting, lifecycle monitoring and automation controls.
 - **[Module 07 — Application Integration & Federation](./07-Application-Integration-and-Federation/README.md):** Enterprise application onboarding, SSO, SAML, OAuth 2.0, OpenID Connect, SCIM, application permissions and credential governance.
 - **[Module 06 — Conditional Access & MFA](./06-Conditional-Access-and-MFA/README.md):** Enterprise Conditional Access governance, phishing-resistant MFA for privileged identities, risk-based access and authentication assurance.
