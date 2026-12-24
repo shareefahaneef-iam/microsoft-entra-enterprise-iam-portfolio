@@ -12,6 +12,7 @@ The guide provides the portfolio structure, all 13 module links and selected sup
 
 ## Featured Work
 
+- **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
 - **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
 - **[Module 12 — IAM Metrics, KPIs & Reporting](./12-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
 - **[Module 13 — Advanced Identity & Workload Governance](./13-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
