@@ -1,0 +1,13 @@
+Entitlement ID,Application,Business Capability,Entitlement / Permission,Access Level,Business Owner,Technical Owner,Risk Classification,SoD Relevant,Approval Requirement
+ENT-001,Core Banking,Customer Records,View customer profile,Read,Customer Service Manager,Core Banking Application Owner,Sensitive,No,Line manager + application owner
+ENT-002,Core Banking,Customer Records,Update customer contact details,Modify,Customer Service Manager,Core Banking Application Owner,Sensitive,Yes,Line manager + application owner
+ENT-003,Payment Platform,Payment Processing,Create payment instruction,Create,Payments Operations Manager,Payment Platform Owner,High,Yes,Line manager + payments owner
+ENT-004,Payment Platform,Payment Processing,Submit payment for processing,Initiate,Payments Operations Manager,Payment Platform Owner,High,Yes,Line manager + payments owner
+ENT-005,Payment Platform,Payment Authorisation,Approve payment instruction,Approve,Head of Payments,Payment Platform Owner,Critical,Yes,Delegated payment approver
+ENT-006,Finance System,Financial Reporting,View financial reports,Read,Finance Manager,Finance Systems Owner,Medium,No,Line manager
+ENT-007,Finance System,Financial Journals,Create journal entry,Create,Financial Controller,Finance Systems Owner,High,Yes,Line manager + finance owner
+ENT-008,Finance System,Financial Journals,Approve journal entry,Approve,Financial Controller,Finance Systems Owner,Critical,Yes,Independent authorised approver
+ENT-009,HR System,Employee Records,Create employee record,Create,HR Operations Manager,HR Systems Owner,High,Yes,HR manager + HR system owner
+ENT-010,HR System,Employee Records,Modify employee record,Modify,HR Operations Manager,HR Systems Owner,High,Yes,HR manager + HR system owner
+ENT-011,Directory Service,Identity Administration,Manage user accounts,Admin,Identity Platform Owner,Directory Service Owner,Critical,Yes,Privileged access approval
+ENT-012,Audit Repository,Audit Information,View audit records,Read,Chief Audit Executive,Audit Platform Owner,Sensitive,No,Audit management approval
