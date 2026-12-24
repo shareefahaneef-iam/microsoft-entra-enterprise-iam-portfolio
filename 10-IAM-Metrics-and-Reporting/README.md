@@ -7,11 +7,17 @@ This module provides a management reporting model for enterprise Identity and Ac
 
 ## Dashboard
 
-The companion Excel workbook contains an interactive management dashboard, metric data, definitions and an action tracker.
+The companion Excel workbook contains four worksheets:
+1. **Management Dashboard** — KPI/KRI summary with reporting-period, business-unit and application dropdown filters.
+2. **Metric Data** — illustrative sample records used by the dashboard.
+3. **Metric Definitions** — definitions, targets, measurement units, performance direction and suggested owners.
+4. **Action Tracker** — sample remediation actions, priorities, owners, due dates and status.
 
-[Open the Enterprise IAM Management Dashboard](./Enterprise_IAM_Management_Dashboard.xlsx)
+[Download the Enterprise IAM Management Dashboard (Excel)](https://raw.githubusercontent.com/shareefahaneef-iam/microsoft-entra-enterprise-iam-portfolio/main/10-IAM-Metrics-and-Reporting/Enterprise_IAM_Management_Dashboard.xlsx)
 
-The workbook uses illustrative sample data only. It is not a live connection to Microsoft Entra ID or SailPoint. Download the workbook from GitHub and open it in Excel to use its filters and dashboard features.
+GitHub may not render an Excel workbook in its file preview. Download the workbook and open it in Microsoft Excel to view the worksheets, use the dropdown filters and recalculate the dashboard. If a preview is unavailable, that does not mean the workbook is empty.
+
+The workbook uses illustrative sample data only. It is not a live connection to Microsoft Entra ID or SailPoint.
 
 ## Dashboard scope
 
@@ -32,6 +38,7 @@ The workbook uses illustrative sample data only. It is not a live connection to 
 - **Performance Direction** identifies whether a higher or lower result is better.
   - Higher: a larger value indicates better performance (for example, MFA coverage).
   - Lower: a smaller value indicates lower risk (for example, orphaned accounts).
+- KPI values are averaged across the selected matching records; KRI counts are summed across the selected matching records.
 
 ## Management use
 The dashboard should support:
