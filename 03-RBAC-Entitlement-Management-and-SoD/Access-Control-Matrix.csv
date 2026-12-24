@@ -1,0 +1,7 @@
+Role ID,Business Role,Core Banking - Customer Profile,Core Banking - Customer Update,Payment Platform - Create/Initiate,Payment Platform - Approve,Finance System - Reports,Finance System - Journal Create,Finance System - Journal Approve,HR System - Employee Records,Audit Repository - Read,Directory Service - Admin
+BR-001,Finance Analyst,No Access,No Access,No Access,No Access,Read,No Access,No Access,No Access,No Access,No Access
+BR-002,Payment Officer,Read,No Access,Create / Initiate,No Access,Read,No Access,No Access,No Access,No Access,No Access
+BR-003,Payment Approver,Read,No Access,No Access,Approve,Read,No Access,No Access,No Access,No Access,No Access
+BR-004,Customer Service Officer,Read,Modify,No Access,No Access,No Access,No Access,No Access,No Access,No Access,No Access
+BR-005,HR Officer,No Access,No Access,No Access,No Access,No Access,No Access,No Access,Create / Modify,No Access,No Access
+BR-006,Internal Auditor,Read,Read,Read-only,Read-only,Read,Read-only,Read-only,Read-only,Read,No Access
