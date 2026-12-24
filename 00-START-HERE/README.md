@@ -18,7 +18,7 @@ It reflects professional experience across banking and technology environments, 
 | 04 | Identity Governance & Access Reviews | [Published](../04-Identity-Governance-and-Access-Reviews/README.md) |
 | 05 | Privileged Access Management (PAM) | [Published](../05-Privileged-Access-Management/README.md) |
 | 06 | Conditional Access & MFA | [Published](../06-Conditional-Access-and-MFA/README.md) |
-| 07 | Application Integration & Federation | Planned |
+| 07 | Application Integration & Federation | [Published](../07-Application-Integration-and-Federation/README.md) |
 | 08 | Hybrid Identity Architecture | Planned |
 | 09 | PowerShell & Identity Automation | Planned |
 | 10 | Endpoint Privilege Management | Planned |
@@ -27,6 +27,12 @@ It reflects professional experience across banking and technology environments, 
 | 13 | Advanced Identity & Workload Governance | [Published](../13-Advanced-Identity-and-Workload-Governance/README.md) |
 
 ## Featured Artefacts
+
+### Application Integration & Federation — Module 07
+
+Module 07 presents an enterprise application integration and federation governance model covering SSO, authentication protocols, application permissions, provisioning and credential lifecycle controls.
+
+- [Module 07 overview](../07-Application-Integration-and-Federation/README.md)
 
 ### Conditional Access & MFA — Module 06
 
