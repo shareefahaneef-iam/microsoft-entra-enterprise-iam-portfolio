@@ -32,7 +32,6 @@ Microsoft Entra ID, SailPoint IdentityIQ, Conditional Access, MFA, Privileged Id
 
 Portfolio content is identified according to its nature:
 
-- **Hands-on Lab:** Configuration and testing completed in a controlled learning environment.
 - **Simulation:** Scenario-based work using sample data, scripts or documentation.
 - **Architecture & Design:** Proposed enterprise architectures, governance frameworks and implementation recommendations.
 
