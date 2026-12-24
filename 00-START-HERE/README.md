@@ -15,7 +15,7 @@ It reflects professional experience across banking and technology environments, 
 | 01 | Enterprise IAM Strategy & Roadmap | [Published](../01-IAM-Strategy-and-Roadmap/README.md) |
 | 02 | Identity Lifecycle Management – JML | [Published](../02-Identity-Lifecycle-Management/README.md) |
 | 03 | RBAC, Entitlement Management & SoD | [Published](../03-RBAC-Entitlement-Management-and-SoD/README.md) |
-| 04 | Identity Governance & Access Reviews | Planned |
+| 04 | Identity Governance & Access Reviews | [Published](../04-Identity-Governance-and-Access-Reviews/README.md) |
 | 05 | Privileged Access Management | Planned |
 | 06 | Conditional Access & MFA | Planned |
 | 07 | Application Integration & Federation | Planned |
@@ -28,13 +28,18 @@ It reflects professional experience across banking and technology environments, 
 
 ## Featured Artefacts
 
-### Access Governance – Module 03
+### Access Governance – Module 04
+
+Module 04 presents a governance operating model for periodic access certification and event-driven access reviews following department, job-title or responsibility changes.
+
+- [Module 04 overview](../04-Identity-Governance-and-Access-Reviews/README.md)
+
+### Role and Entitlement Governance – Module 03
 
 Module 03 presents a role-based access governance model, an Access Control Matrix, entitlement ownership and illustrative SoD conflict scenarios.
 
 - [Module 03 overview](../03-RBAC-Entitlement-Management-and-SoD/README.md)
 - [Access Control Matrix (CSV)](../03-RBAC-Entitlement-Management-and-SoD/Access-Control-Matrix.csv)
-
 
 ### Management Reporting
 
