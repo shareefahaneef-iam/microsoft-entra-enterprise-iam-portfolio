@@ -12,16 +12,17 @@ The guide provides the portfolio structure, module directory and selected suppor
 
 ## Featured Work
 
-- **[Module 09 — IAM Governance, Risk & Assurance](./09-IAM-Governance-Risk-and-Assurance/README.md):** Information security policy library, IAM risk and control frameworks, assurance, audit remediation and exception governance.
-- **[Module 08 — PowerShell & Identity Automation](./08-PowerShell-and-Identity-Automation/README.md):** Governance-led PowerShell and Microsoft Graph automation design, read-only identity reporting, lifecycle monitoring and automation controls.
-- **[Module 07 — Application Integration & Federation](./07-Application-Integration-and-Federation/README.md):** Enterprise application onboarding, SSO, SAML, OAuth 2.0, OpenID Connect, SCIM, application permissions and credential governance.
-- **[Module 06 — Conditional Access & MFA](./06-Conditional-Access-and-MFA/README.md):** Enterprise Conditional Access governance, phishing-resistant MFA for privileged identities, risk-based access and authentication assurance.
-- **[Module 05 — Privileged Access Management (PAM)](./05-Privileged-Access-Management/README.md):** Privileged identity governance, just-in-time elevation, approval controls, emergency access and management risk indicators.
-- **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
-- **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
-- **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
-- **[Module 10 — IAM Metrics, KPIs & Reporting](./10-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
-- **[Module 11 — Advanced Identity & Workload Governance](./11-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
+1. **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
+2. **[Module 02 — Identity Lifecycle Management – JML](./02-Identity-Lifecycle-Management/README.md):** Joiner, mover and leaver lifecycle governance, access provisioning and timely deprovisioning.
+3. **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
+4. **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
+5. **[Module 05 — Privileged Access Management (PAM)](./05-Privileged-Access-Management/README.md):** Privileged identity governance, just-in-time elevation, approval controls, emergency access and management risk indicators.
+6. **[Module 06 — Conditional Access & MFA](./06-Conditional-Access-and-MFA/README.md):** Enterprise Conditional Access governance, phishing-resistant MFA for privileged identities, risk-based access and authentication assurance.
+7. **[Module 07 — Application Integration & Federation](./07-Application-Integration-and-Federation/README.md):** Enterprise application onboarding, SSO, SAML, OAuth 2.0, OpenID Connect, SCIM, application permissions and credential governance.
+8. **[Module 08 — PowerShell & Identity Automation](./08-PowerShell-and-Identity-Automation/README.md):** Governance-led PowerShell and Microsoft Graph automation design, read-only identity reporting, lifecycle monitoring and automation controls.
+9. **[Module 09 — IAM Governance, Risk & Assurance](./09-IAM-Governance-Risk-and-Assurance/README.md):** Information security policy library, IAM risk and control frameworks, assurance, audit remediation and exception governance.
+10. **[Module 10 — IAM Metrics, KPIs & Reporting](./10-IAM-Metrics-and-Reporting/README.md):** Management dashboard prototype, metric definitions and remediation tracking.
+11. **[Module 11 — Advanced Identity & Workload Governance](./11-Advanced-Identity-and-Workload-Governance/README.md):** Workload identity inventory and risk assessment examples.
 
 ## Technology Focus
 
