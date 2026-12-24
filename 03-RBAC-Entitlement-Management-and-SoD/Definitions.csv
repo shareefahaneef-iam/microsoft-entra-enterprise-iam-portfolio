@@ -1,0 +1,13 @@
+Term / Field,Definition,Example / Guidance
+Access Control Matrix (ACM),A structured mapping of business roles or users against applications resources and permitted access rights,This workbook uses a role-based matrix
+Business Role,A logical grouping of access aligned to a job function or business responsibility,Payment Officer
+Entitlement,A specific permission or access right within an application or system,Approve payment instruction
+Access Level,The type of action permitted by an entitlement,"Read; Create; Modify; Initiate; Approve; Admin"
+No Access,The role is not intended to receive the specified permission,A Finance Analyst has no payment approval permission
+Business Owner,Accountable owner who validates the business need and approves the role or entitlement definition,Finance Manager
+Technical Owner,Accountable technical owner who validates the application permission and implementation constraints,Payment Platform Owner
+Risk Classification,The relative sensitivity or impact associated with an entitlement,Medium; High; Critical
+SoD Conflict,An incompatible combination of duties that could create fraud error or control circumvention risk,Payment initiation and approval by the same person
+Maker-checker,A control requiring one person to initiate or prepare an activity and another independent person to approve it,Payment Officer initiates; Payment Approver approves
+Review Frequency,The proposed periodicity for reassessing role or entitlement appropriateness,Quarterly for high-risk roles; semi-annual for medium-risk roles subject to policy
+Proposed,A design recommendation that has not been represented as formally approved or implemented,All example records in this module are proposed and illustrative
