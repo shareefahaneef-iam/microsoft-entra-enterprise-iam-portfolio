@@ -12,6 +12,7 @@ The guide provides the portfolio structure, all 13 module links and selected sup
 
 ## Featured Work
 
+- **[Module 05 — Privileged Access Management (PAM)](./05-Privileged-Access-Management/README.md):** Privileged identity governance, just-in-time elevation, approval controls, emergency access and management risk indicators.
 - **[Module 04 — Identity Governance & Access Reviews](./04-Identity-Governance-and-Access-Reviews/README.md):** Periodic access certification, event-driven mover reviews, remediation governance and management metrics.
 - **[Module 03 — RBAC, Entitlement Management & SoD](./03-RBAC-Entitlement-Management-and-SoD/README.md):** Access Control Matrix, business role catalogue, entitlement register and illustrative SoD governance.
 - **[Module 01 — Enterprise IAM Strategy & Roadmap](./01-IAM-Strategy-and-Roadmap/README.md):** Enterprise IAM target state, governance model, maturity assessment and transformation roadmap.
@@ -30,7 +31,7 @@ Portfolio content is identified according to its nature:
 - **Simulation:** Scenario-based work using sample data, scripts or documentation.
 - **Architecture & Design:** Proposed enterprise architectures, governance frameworks and implementation recommendations.
 
-Simulations and proposed designs are not presented as production implementations. Supporting evidence is included within the relevant modules.
+Simulations and proposed designs are not presented as production implementations. Supporting artefacts are included within the relevant modules.
 
 ---
 
