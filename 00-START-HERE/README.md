@@ -19,7 +19,6 @@ It reflects professional experience across banking and technology environments, 
 | 05 | Privileged Access Management (PAM) | [Published](../05-Privileged-Access-Management/README.md) |
 | 06 | Conditional Access & MFA | [Published](../06-Conditional-Access-and-MFA/README.md) |
 | 07 | Application Integration & Federation | [Published](../07-Application-Integration-and-Federation/README.md) |
-| 08 | Hybrid Identity Architecture | Planned |
 | 09 | PowerShell & Identity Automation | Planned |
 | 10 | Endpoint Privilege Management | Planned |
 | 11 | IAM Governance, Risk & Assurance | Planned |
