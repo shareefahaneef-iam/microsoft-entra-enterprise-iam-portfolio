@@ -13,7 +13,7 @@ It reflects professional experience across banking and technology environments, 
 | Module | Topic | Status |
 |---|---|---|
 | 01 | Enterprise IAM Strategy & Roadmap | [Published](../01-IAM-Strategy-and-Roadmap/README.md) |
-| 02 | Identity Lifecycle Management – JML | Planned |
+| 02 | Identity Lifecycle Management – JML | [Published](../02-Identity-Lifecycle-Management/README.md) |
 | 03 | RBAC, Entitlement Management & SoD | Planned |
 | 04 | Identity Governance & Access Reviews | Planned |
 | 05 | Privileged Access Management | Planned |
