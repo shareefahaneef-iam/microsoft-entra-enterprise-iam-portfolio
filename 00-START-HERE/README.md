@@ -20,11 +20,24 @@ It reflects professional experience across banking and technology environments, 
 | 06 | Conditional Access & MFA | [Published](../06-Conditional-Access-and-MFA/README.md) |
 | 07 | Application Integration & Federation | [Published](../07-Application-Integration-and-Federation/README.md) |
 | 08 | PowerShell & Identity Automation | [Published](../08-PowerShell-and-Identity-Automation/README.md) |
-| 09 | IAM Governance, Risk & Assurance | Planned |
+| 09 | IAM Governance, Risk & Assurance | [Published](../09-IAM-Governance-Risk-and-Assurance/README.md) |
 | 10 | IAM Metrics, KPIs & Reporting | [Published](../10-IAM-Metrics-and-Reporting/README.md) |
 | 11 | Advanced Identity & Workload Governance | [Published](../11-Advanced-Identity-and-Workload-Governance/README.md) |
 
 ## Featured Artefacts
+
+### IAM Governance, Risk & Assurance — Module 09
+
+Module 09 presents a proposed enterprise IAM governance framework supported by six information security policy and standards documents, risk and control registers, audit remediation tracking and exception governance.
+
+- [Module 09 overview](../09-IAM-Governance-Risk-and-Assurance/README.md)
+- [Information Security Policy](../09-IAM-Governance-Risk-and-Assurance/01-Information-Security-Policy/Information-Security-Policy.md)
+- [Access Control Policy](../09-IAM-Governance-Risk-and-Assurance/02-Access-Control-Policy/Access-Control-Policy.md)
+- [Identity and Access Management Policy](../09-IAM-Governance-Risk-and-Assurance/03-IAM-Policy/Identity-and-Access-Management-Policy.md)
+- [Privileged Access Management Policy](../09-IAM-Governance-Risk-and-Assurance/04-Privileged-Access-Policy/Privileged-Access-Management-Policy.md)
+- [Authentication and Credential Management Policy](../09-IAM-Governance-Risk-and-Assurance/05-Authentication-Policy/Authentication-and-Credential-Management-Policy.md)
+- [Access Review and Recertification Standard](../09-IAM-Governance-Risk-and-Assurance/06-Access-Review-Standard/Access-Review-and-Recertification-Standard.md)
+- [IAM Governance Registers](../09-IAM-Governance-Risk-and-Assurance/07-Governance-Registers/)
 
 ### PowerShell & Identity Automation — Module 08
 
